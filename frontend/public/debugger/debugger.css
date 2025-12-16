@@ -1,0 +1,42 @@
+body { 
+    font-family: system-ui, sans-serif; 
+    padding: 1rem; 
+    background-color: #000000;
+    color: #333;
+}
+
+.controls { 
+    margin-bottom: 1.5rem; 
+    display: flex; 
+    gap: 0.5rem; 
+    align-items: center; 
+}
+
+input { 
+    padding: 8px; 
+    font-size: 1rem; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button { 
+    padding: 8px 12px; 
+    font-size: 1rem; 
+    cursor: pointer; 
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.mermaid { 
+    text-align: center;
+    background-color: #000000;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}

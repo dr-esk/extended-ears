@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Extended Ears</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="chat">
+    <div class="container"></div>
+    <h1>Extended Ears</h1>
+
+    <div>
+        <h2> Room and ID</h2>
+        <input id="userId" type="text" placeholder="Your ID">
+        <input id="signalingIp" type="text" placeholder="Enter signaling server IP" value="">
+        <input id="roomId" type="text" placeholder="Enter room">
+        <button id="registerButton">Register</button>
+    </div>
+
+    <div class="audio-settings">
+        <h3>Connection Mode</h3>
+        <div class="toggle-group">
+            <label for="twoWay">Two way</label>
+            <label class="switch">
+                <input type="checkbox" id="twoWay">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <h3>Audio Processing</h3>
+        <div class="toggle-group">
+            <label for="autoGainControl">Auto Gain Control</label>
+            <label class="switch">
+                <input type="checkbox" id="autoGainControl">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="toggle-group">
+            <label for="echoCancellation">Echo Cancellation</label>
+            <label class="switch">
+                <input type="checkbox" id="echoCancellation">
+                <span class="slider"></span>
+            </label>
+        </div>
+        <div class="toggle-group">
+            <label for="noiseSuppression">Noise Suppression</label>
+            <label class="switch">
+                <input type="checkbox" id="noiseSuppression">
+                <span class="slider"></span>
+            </label>
+        </div>
+    </div>
+
+    <br>
+
+    <button id="addConnectionButton">+ Add Connection</button>
+
+    <div id="peerConnectionList"></div>
+
+    <h2>Activity</h2>
+    <button id="clearActivityButton">Clear</button>
+    <button id="getStatus">Get Status</button>
+
+    <div class="log">
+        <ul id="activityList"></ul>
+    </div>
+
+    <script src="app.js"></script>
+    </div>
+</body>
+
+</html>

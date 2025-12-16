@@ -1,0 +1,6 @@
+{
+    "name": "extended-ears-signaling-server",
+    "dependencies": {
+        "ws": "^8.18.0"
+    }
+}
